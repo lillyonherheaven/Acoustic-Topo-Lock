@@ -14,7 +14,6 @@ python -m venv .venv
 .\.venv\Scripts\python.exe -m streamlit run app.py
 ```
 
-
 Open [the local dashboard](http://127.0.0.1:8501). On macOS or Linux, use `.venv/bin/python` for the last two commands. Streamlit serves on loopback by default.
 
 For a smaller backend-only environment, use `python -m pip install -e ".[test]"`. The GUI and training dependencies are separate extras.
@@ -91,6 +90,7 @@ git push -u origin HEAD
 Use the existing remote if `origin` is configured. The included GitHub Actions workflow exercises the UI and research extras on Windows when a push or pull request triggers it. The repository ignores local research inputs and artifacts.
 
 ## References
+
 
 - ASVspoof organizers, official 2019 dataset and evaluation plan. [Dataset](https://datashare.ed.ac.uk/items/31074a11-b6f6-4e92-a4ad-07093f8c0c45) · [Evaluation plan](https://www.asvspoof.org/asvspoof2019/asvspoof2019_evaluation_plan.pdf)
 - SpeechBrain, speaker-recognition model and versioned inference API. [ECAPA model card](https://huggingface.co/speechbrain/spkrec-ecapa-voxceleb) · [SpeechBrain API](https://speechbrain.readthedocs.io/en/v1.0.3/API/speechbrain.inference.interfaces.html)
